@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Write(*)",
+      "Edit(*)",
+      "Bash(npm*)",
+      "Bash(python*)",
+      "Bash(pip*)",
+      "Bash(git status*)",
+      "Bash(ls*)",
+      "mcp__supabase__execute_sql"
+    ],
+    "deny": [
+      "Bash(rm -rf*)",
+      "Bash(git push*)"
+      
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "supabase",
+    "chrome-devtools"
+  ]
+}
